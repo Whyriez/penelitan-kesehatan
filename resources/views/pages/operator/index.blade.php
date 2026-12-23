@@ -5,7 +5,7 @@
     <main class="flex-1 p-4 sm:p-6 lg:p-8 overflow-x-auto">
         <div class="max-w-7xl mx-auto space-y-8">
             <div class="fade-in">
-                <h1 class="text-2xl font-bold text-gray-900">Dashboard Admin</h1>
+                <h1 class="text-2xl font-bold text-gray-900">Dashboard Operator</h1>
                 <p class="text-gray-600 mt-2">Ringkasan aktivitas dan statistik sistem</p>
             </div>
 
@@ -96,7 +96,7 @@
 
                     <div class="flex justify-between items-center mb-6">
                         <h3 class="text-lg font-semibold text-gray-900">Statistik Dokumen</h3>
-                        <form id="chart-filter-form" method="GET" action="{{ route('admin.index') }}">
+                        <form id="chart-filter-form" method="GET" action="{{ route('operator.index') }}">
                             <select name="chart_filter" id="chart_filter"
                                 class="text-sm border border-gray-300 rounded-lg px-3 py-1 focus:ring-2 focus:ring-blue-500">
                                 <option value="bulan_ini"

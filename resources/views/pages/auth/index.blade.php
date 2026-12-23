@@ -285,9 +285,6 @@
                            class="text-green-600 hover:text-green-800 font-medium transition-colors">
                             Daftar Akun Baru
                         </a>
-                        <a href="#" class="text-green-600 hover:text-green-800 font-medium transition-colors">
-                            Lupa Password?
-                        </a>
                     </div>
 
                     <button type="submit" id="login-btn"
